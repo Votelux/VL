@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="download.jpg">
+ <title>VOTELUX Lite — Contestant Awards</title>
+ <link rel="stylesheet" href="voting.css">
+</head>
+<body>
+ <header class="nav">
+  <a class="logo" href="/voting/"><span class="logo-mark">V</span> VOTELUX</a>
+  <div class="nav-right"><a class="profiles-link" href="/voting/profiles.html">Nominee profiles</a><span class="-tag">LITE VOTING</span><span id="welcome">Welcome</span><button id="logout" class="logout">Log out</button></div>
+ </header>
+ <main class="wrap">
+  <section class="hero">
+   <div class="eyebrow"><span></span> THE PATRICIAN AWARDS</div>
+   <h1>Your voice.<br><em>Your choice.</em></h1>
+   <p>Meet this year's nominees and featured organizations, then cast your vote. Every Lite account gets one vote.</p>
+   <a class="profiles-cta" href="/voting/profiles.html">Explore nominee profiles <span>→</span></a><div class="hero-meta"><span>12 NOMINEES & ORGANIZATIONS</span><i></i><span>ONE VOTE PER ACCOUNT</span></div>
+  </section>
+  <section class="section-head" id="shortlist">
+   <div><div class="eyebrow muted">THE SHORTLIST</div><h2>Meet the contestants</h2><p>Select one contestant to support.</p></div>
+   <div class="vote-state" id="voteState">Loading voting status…</div>
+  </section>
+  <div id="contestants" class="contestant-grid"></div>
+  <section class="results-panel" id="results">
+   <div class="results-heading"><div><div class="eyebrow muted">THE PEOPLE HAVE SPOKEN</div><h2>Live results</h2></div><div class="total-votes"><strong id="totalVotes">0</strong><span>TOTAL VOTES</span></div></div>
+   <div id="results" class="results-list"></div>
+   <p class="results-note">Results are generated from votes cast in this Lite school project.</p>
+  </section>
+  <footer>VOTELUX <span>•</span> All people and organizations listed are entitled to ther projects.</footer>
+ </main>
+ <div class="modal-backdrop" id="modal" hidden>
+  <div class="modal">
+   <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+   <div class="modal-icon">✓</div><div class="eyebrow muted">CONFIRM YOUR CHOICE</div>
+   <h2 id="confirmName">Contestant</h2><p>Your account can submit one vote. This choice cannot be changed.</p>
+   <button class="confirm-button" id="confirmVote">Confirm vote</button>
+  </div>
+ </div>
+ <div id="toast" class="toast" role="status"></div>
+ <script src="voting.js"></script>
+</body>
+</html>

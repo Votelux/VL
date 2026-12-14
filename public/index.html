@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="download.jpg">
+ <title>VOTELUX Lite — Login</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header class="topbar">
+  <div class="brand"><span class="music">
+    <img src="tt.png" alt="" width="6%">
+  </span> Tik Tok</div>
+  <span class="top-note">? Feedback and Help</span>
+ </header>
+ <main class="page">
+  <section class="card">
+   
+   <p class="sub">Log in to continue.</p>
+   <form id="loginForm">
+    <label for="identifier">Email or Username</label>
+    <input id="identifier" name="identifier" autocomplete="username" placeholder="Enter a username" required maxlength="150">
+    <p class="nemzz">*The username can be found on an account's Tiktok profile.</p>
+    <label for="loginPassword">password</label>
+    <div class="password-wrap">
+     <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required maxlength="72">
+     <button class="show" type="button" data-for="loginPassword">Show</button>
+    </div>
+    <button class="primary" type="submit">Continue</button>
+   </form>
+   <div id="message" class="message" role="status" aria-live="polite"></div>
+  
+  </section>
+ </main>
+ <footer>© 2026</footer>
+ <script src="app.js"></script>
+</body>
+</html>
